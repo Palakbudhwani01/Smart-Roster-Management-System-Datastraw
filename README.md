@@ -49,7 +49,7 @@ D2C operations agencies juggle complex, overlapping commitments:
 - **Database & Auth:** Supabase PostgreSQL (15+ relational tables + RLS), Supabase Auth
 - **Server-Side Function:** Supabase Edge Function (`supabase/functions/validate-roster/index.ts`)
 - **Notifications:** Custom Toast Notification Context
-- **Deployment Target:** Vercel (`vercel.json` SPA rewrites included; **not yet deployed** per instructions)
+- **Deployment Target:** Vercel 
 
 ---
 
